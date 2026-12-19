@@ -1,0 +1,15 @@
+{
+  "name": "nexus-universal-academy",
+  "version": "2.12.0",
+  "modules": 36,
+  "source": "https://github.com/Christnovie/NEXUS",
+  "sha256": {
+    "nexus-universal-academy/SKILL.md": "caf36a83fb9080280f1f6443952141659e4488566f87d02898d064d4f6591ad5",
+    "nexus-universal-academy/references/continuity.md": "041e0b516391f40a3fdff84d25e2e1c1f39810cb30cf65737fd707e5eb727d9b",
+    "nexus-universal-academy/references/engine.md": "608fc61de64804988773ee3d4c3f0711f021b03d94ce0bf27b235c011d21c5e2",
+    "nexus-universal-academy/references/learning.md": "a343ed455b9d9430780e8e093ba1be861346a43d7f903e6f851c25e5b2104613",
+    "nexus-universal-academy/references/modules.md": "0aa23314683092e45db27555e74cf8ece3e86889938ddc825c589c2eaf89d06b",
+    "nexus-universal-academy/references/projects.md": "0acee69d6abb6d0e9501dd6ff50d7ca531b84fd1ff5a771a395c7f57331684c1",
+    "nexus-universal-academy/references/registry.json": "200466ec5e10d15ef9d9eed03d68731db6a259b9ce456a8a7972bfa94ec9bb20"
+  }
+}
