@@ -1,11 +1,27 @@
-# NEXUS Universal Academy 2.12
+# NEXUS Universal Academy
 
-Copier cette demande dans un nouveau chat disposant de la création de skills et de la lecture de GitHub.
+**2.12.0** · Un tuteur adaptatif pour apprendre par des exercices, des expériences et des projets. Le moteur comporte 36 modules de départ et 144 idées de projets informatiques. Il peut préparer des fiches pour d'autres disciplines.
+
+## Démarrer dans ChatGPT
+
+Dans un nouveau chat, envoie cette demande en une seule fois.
 
 ```text
-Installe et lance le skill NEXUS depuis https://github.com/Christnovie/NEXUS en suivant INSTALL.md.
+Installe et lance NEXUS depuis https://github.com/Christnovie/NEXUS en suivant INSTALL.md. Si l’installation est indisponible, lance CHAT.md dans ce chat et précise le mode utilisé.
 ```
 
-Le paquet pédagogique comprend les procédures du moteur, 36 modules et 144 exemples de projets. Les nouvelles disciplines peuvent donner lieu à des fiches complémentaires. Les scripts, historiques et données des élèves restent exclus de cette distribution. La sauvegarde privée, les outils et les tâches en arrière-plan dépendent du compte. L’installation peut nécessiter la confirmation du titulaire.
+La création de skills et la lecture de GitHub dépendent du compte. Si la demande ne fonctionne pas, le [guide pas à pas](GUIDE.md) contient une instruction autonome utilisable sur téléphone, même sans accès au dépôt.
 
-[Procédure d’installation](INSTALL.md) · [Manifeste de version](release.json) · [Skill NEXUS](nexus-universal-academy/SKILL.md)
+## Installer sur ordinateur avec Codex
+
+Avec Git et une version de Codex CLI qui propose les deux commandes ci-dessous, dans Bash, zsh ou PowerShell 7 et plus récent, exécute cette ligne.
+
+```sh
+codex plugin marketplace add Christnovie/NEXUS && codex plugin add nexus@nexus-academy
+```
+
+Dans une nouvelle conversation Codex, écris `NEXUS`. L'installation reste locale à cet environnement. Le plugin est distribué par ce dépôt communautaire.
+
+[Guide complet](GUIDE.md) · [Procédure d'installation](INSTALL.md) · [Mode conversationnel](CHAT.md) · [Manifeste](release.json) · [Skill](nexus-universal-academy/SKILL.md)
+
+Le paquet inclut les méthodes pédagogiques et les références. Les scripts du moteur de développement, les profils et les accès cloud sont exclus. Ne dépose jamais tes notes ou données personnelles dans ce dépôt public.

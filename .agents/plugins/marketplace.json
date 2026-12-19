@@ -1,0 +1,20 @@
+{
+  "name": "nexus-academy",
+  "interface": {
+    "displayName": "NEXUS Academy"
+  },
+  "plugins": [
+    {
+      "name": "nexus",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nexus"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nexus",
+  "version": "2.12.0",
+  "description": "NEXUS Universal Academy — cours adaptatifs, exercices, laboratoires et missions avec création de fiches par thème."
+}

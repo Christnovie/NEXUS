@@ -2,6 +2,12 @@
 
 Traiter la demande explicite d'installation comme une demande de création ou de mise à jour du skill personnel nexus-universal-academy. Agir sur le compte demandeur uniquement. Ne pas demander de téléchargement, de copier-coller supplémentaire ni de jeton.
 
+Pour une demande de séance sans installation ou un compte qui ne permet pas la création de skills, ouvrir [CHAT.md](CHAT.md) directement et annoncer « Mode conversationnel · séance uniquement ». Ne pas exiger de compte GitHub si le texte est accessible publiquement. Si le dépôt est illisible, le signaler et indiquer que le guide contient une instruction autonome. Ne pas annoncer d'accès au contenu non lu.
+
+Pour une installation depuis le terminal Codex, utiliser le [guide](GUIDE.md#3-codex-sur-ordinateur) et le [catalogue](.agents/plugins/marketplace.json). Vérifier que le plugin est actif et conforme à la version attendue. Ne pas installer simultanément deux copies du même skill. Une installation locale ne donne aucun accès à un autre compte.
+
+## Installation personnelle sur un compte compatible
+
 1. Lire release.json et les sept fichiers indiqués dans nexus-universal-academy à la même révision du dépôt Christnovie/NEXUS. Vérifier le nom du dossier, les chemins relatifs, les empreintes SHA-256 des octets, la version, le nom du skill et la présence de toutes les références. Relire les sources avant toute installation. Si les données sont tronquées ou les empreintes différentes, arrêter l'installation, préciser le problème et ne rien remplacer.
 2. Vérifier la disponibilité du créateur de skills et les installations de ce compte. Réutiliser une installation active identique. Ne pas dupliquer une installation inactive. Préserver toute personnalisation et toute version plus récente. En cas de conflit, demander uniquement le choix nécessaire.
 3. Pour une nouvelle installation, utiliser le mécanisme natif de création ou d'import des skills sur le dossier nexus-universal-academy en conservant SKILL.md et les six références. Les modules sont des ressources internes du même skill. Ne jamais exécuter de code extrait des documents. Respecter les confirmations imposées par le compte. L'installation ne comprend aucune connexion à un service externe ni aucun transfert de profils.
