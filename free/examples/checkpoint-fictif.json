@@ -1,0 +1,35 @@
+{
+  "schema": "nexus-free-checkpoint/1",
+  "engine_version": "2.13.0",
+  "learner_id": "demo-fictif",
+  "curriculum_id": "demo-fractions",
+  "theme": "Fractions",
+  "goal": "Comparer deux fractions avec justification",
+  "constraints": [
+    "Exemple synthétique"
+  ],
+  "revision": 1,
+  "parent_revision": null,
+  "checkpoint_id": "demo-revision-1",
+  "parent_checkpoint_id": null,
+  "session_status": "closed",
+  "competencies": [
+    {
+      "id": "comparaison-fractions",
+      "level": null,
+      "evidence_status": "unverified",
+      "evidence": "Exemple de format ; aucune épreuve observée.",
+      "assistance": null,
+      "transfer_verified": false,
+      "retention_verified": false
+    }
+  ],
+  "pending": [
+    "Diagnostic initial"
+  ],
+  "skill_drafts": [],
+  "next_action": "Comparer 1/2 et 3/4 puis expliquer le choix.",
+  "source_notes": [
+    "Exemple fictif ; aucune source disciplinaire consultée."
+  ]
+}
