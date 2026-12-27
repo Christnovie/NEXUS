@@ -9,14 +9,17 @@
   "tested": {
     "local_static_and_synthetic": 21,
     "free_account": false,
-    "connectors": false
+    "connectors": false,
+    "installer_reference_scenarios": 32
   },
   "sha256": {
-    "README.md": "8d18b2541c6b10b3f1c5f21c04a2152d22faa695cb3d85e353cd57fd9f96d78a",
-    "NEXUS-FREE.md": "a0d2c8113212a2df10cbc56e7d7dee76e5e68dd912a17e36c76bca0afe757507",
+    "README.md": "494acf3473bbca9116534510842ee65162c3f6759f57666dd98bcc1c47ec5242",
+    "NEXUS-FREE.md": "f3b5d3f730efc9f908a0ee24243d11ff469b5c0771dbbc166d6ff01be558da93",
     "checkpoint.schema.json": "1404c9774a518b1b032f659e7c99e19eacbc42b15a227334a16f3d3ce6039cf0",
     "examples/checkpoint-fictif.json": "1e475ef454fe4985e6b71e337e58b8037715fb79275cb1103d8fc8b74baf36f3",
-    "tests/RECETTE.md": "15553b99d2c1a0a14b387da1140f6e192171d89a0424fa759226b160a2e21cc3",
+    "tests/RECETTE.md": "e279e34829981b0c1200265fcffedeae052c2d2058fdc39f8880efbda8100626",
     "tests/check.py": "dba5943502ecfc74b56d69349ef4d35720b0457a7f298113bd8b1dfa9881380e"
-  }
+  },
+  "installer_version": "1.0.0",
+  "installer_path": "../INSTALL-AUTO.md"
 }
