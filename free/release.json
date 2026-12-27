@@ -1,0 +1,22 @@
+{
+  "name": "NEXUS Universal Academy Free Edition",
+  "version": "2.13.0",
+  "status": "public-beta",
+  "base_public_version": "2.12.0",
+  "base_public_commit": "84e545c086136d2f32c7e358165074d8c22ba3a1",
+  "required_external_plugins": [],
+  "required_project_files": 1,
+  "tested": {
+    "local_static_and_synthetic": 21,
+    "free_account": false,
+    "connectors": false
+  },
+  "sha256": {
+    "README.md": "8d18b2541c6b10b3f1c5f21c04a2152d22faa695cb3d85e353cd57fd9f96d78a",
+    "NEXUS-FREE.md": "a0d2c8113212a2df10cbc56e7d7dee76e5e68dd912a17e36c76bca0afe757507",
+    "checkpoint.schema.json": "1404c9774a518b1b032f659e7c99e19eacbc42b15a227334a16f3d3ce6039cf0",
+    "examples/checkpoint-fictif.json": "1e475ef454fe4985e6b71e337e58b8037715fb79275cb1103d8fc8b74baf36f3",
+    "tests/RECETTE.md": "15553b99d2c1a0a14b387da1140f6e192171d89a0424fa759226b160a2e21cc3",
+    "tests/check.py": "dba5943502ecfc74b56d69349ef4d35720b0457a7f298113bd8b1dfa9881380e"
+  }
+}
