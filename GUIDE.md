@@ -1,6 +1,6 @@
-# Installer et utiliser NEXUS 2.12.0
+# Installer et utiliser NEXUS — édition native 2.12.0 et Free 2.13.0
 
-Choisis un seul parcours pour commencer. Sur téléphone, essaie d'abord le parcours 1. Sur ordinateur avec Codex, le parcours 3 permet de contrôler directement l'installation.
+L'installateur choisit le parcours adapté à ton environnement. Commence par la commande du parcours 1, puis suis **une étape à la fois**. Le mode Free n'exige aucun plugin ; sur ordinateur avec Codex, le parcours 3 n'est choisi que si cette surface est réellement accessible. [Protocole adaptatif](INSTALL-AUTO.md).
 
 ## 1. ChatGPT sur iPhone, Android ou navigateur
 
@@ -8,12 +8,12 @@ Choisis un seul parcours pour commencer. Sur téléphone, essaie d'abord le parc
 2. Copie tout le texte de ce bloc dans un seul message et envoie-le.
 
 ```text
-Installe et lance NEXUS depuis https://github.com/Christnovie/NEXUS en suivant INSTALL.md. Si l’installation est indisponible, lance CHAT.md dans ce chat et précise le mode utilisé.
+Installe NEXUS Universal Academy depuis https://github.com/Christnovie/NEXUS en suivant INSTALL-AUTO.md. Détecte mon environnement et les capacités réellement disponibles, choisis le mode adapté sans dépense, puis guide-moi étape par étape jusqu'à la vérification et au lancement. Si GitHub est inaccessible, propose immédiatement le guide autonome. Ne prétends pas avoir installé ce que tu n'as pas vérifié.
 ```
 
-3. Si le compte propose une installation, vérifie le nom « nexus-universal-academy » et la source « Christnovie/NEXUS » avant de confirmer. Ne fournis ni mot de passe ni jeton dans le chat. Si seul le mode conversationnel est disponible, tu peux commencer dans ce chat. Si le dépôt ne peut pas être lu, passe au parcours 2.
+3. Suis uniquement l'étape proposée. Si le compte propose une installation native, vérifie « nexus-universal-academy » et la source « Christnovie/NEXUS » avant de confirmer. Pour Free, suis les étapes de projet privé ou de séance autonome du [guide Free](free/README.md). Ne fournis ni mot de passe ni jeton dans le chat. Si le dépôt n'est pas lisible, ouvre et fournis le [guide autonome intégral](free/NEXUS-FREE.md) ou recours minimal du parcours 2.
 4. Au menu, réponds « Nouvel apprenant » pour commencer ou « Apprenant existant » pour reprendre. Tu peux préciser ton objectif dans le même message, par exemple « Nouvel apprenant. Je veux apprendre le langage C en construisant un petit jeu. »
-5. Écris `NEXUS aide` pour vérifier les commandes. Pour vérifier une installation durable, vérifie aussi que le skill est actif dans la liste des skills du compte puis teste `NEXUS` dans un nouveau chat. Le seul affichage du menu ne prouve pas une installation.
+5. Écris `NEXUS aide`. Pour une installation native, vérifie le skill actif et teste un nouveau chat ; pour Free-Projet, teste un nouveau chat **dans le projet privé** avec le guide source et ses instructions. Le menu seul ne prouve ni installation ni stockage.
 6. Termine une séance avec `NEXUS end`. En mode conversationnel, conserve le résumé fourni et réutilise-le dans un autre chat si nécessaire. Il n'y a pas de synchronisation automatique.
 
 ## 2. Si GitHub ou les skills ne sont pas disponibles
@@ -24,7 +24,7 @@ Installe et lance NEXUS depuis https://github.com/Christnovie/NEXUS en suivant I
 Lance NEXUS en mode conversationnel dans ce chat. Affiche d’abord seulement « Nouvel apprenant » et « Apprenant existant », puis attends mon choix. Demande le thème et l’objectif manquants ou reprends mon résumé. Évalue mon niveau avec un exercice court, donne des indices gradués, corrige et propose une variante. Crée une fiche provisoire pour chaque compétence manquante. NEXUS aide affiche les commandes, NEXUS mission propose un projet, NEXUS bilan résume mes acquis démontrés et NEXUS end produit un résumé de reprise. Ne prétends pas avoir installé un skill ou sauvegardé ma progression.
 ```
 
-**Réutilisation dans plusieurs chats.** Si les projets sont disponibles, crée un projet privé nommé NEXUS. Ouvre ses paramètres, place le bloc précédent dans les instructions du projet et enregistre. Pour la version conversationnelle détaillée, tu peux y placer à la place le texte de [CHAT.md](CHAT.md). Dans un nouveau chat de ce projet, écris `NEXUS`. Ne partage pas ton projet de suivi avec d'autres élèves.
+**Réutilisation dans plusieurs chats.** Si les projets sont disponibles, crée un projet privé nommé NEXUS. Ouvre ses paramètres, place le bloc précédent dans les instructions du projet et enregistre. Pour la version détaillée et structurée, utilise [le guide Free autonome](free/NEXUS-FREE.md) et les instructions décrites dans [free/README.md](free/README.md). Dans un nouveau chat de ce projet, écris `NEXUS`. Ne partage pas ton projet de suivi avec d'autres élèves.
 
 ## 3. Codex sur ordinateur
 
