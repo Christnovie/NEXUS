@@ -2,7 +2,15 @@
 
 **Bêta publique ; recette sur un vrai compte Free à faire.** Moteur pédagogique autonome, sans abonnement, GitHub connecté ou Google Drive obligatoire. Distinct du plugin 2.12.0, inchangé.
 
-## Démarrer sur ChatGPT Free
+## Démarrer sur ChatGPT Free — installation guidée
+
+Envoie :
+
+```text
+Installe NEXUS Universal Academy Free depuis https://github.com/Christnovie/NEXUS en suivant INSTALL-AUTO.md. Détecte mon environnement et les capacités réellement disponibles, choisis le mode adapté sans dépense, puis guide-moi étape par étape jusqu'à la vérification et au lancement. Si GitHub est inaccessible, propose immédiatement le guide autonome. Ne prétends pas avoir installé ce que tu n'as pas vérifié.
+```
+
+L'[installateur adaptatif](../INSTALL-AUTO.md) vérifie les capacités réelles du compte et te propose le projet privé ou la séance autonome, étape par étape. Aucun stockage externe obligatoire. La procédure manuelle ci-dessous reste disponible sans lecture du dépôt par ChatGPT.
 
 1. Crée un projet **privé** « NEXUS Free » si disponible.
 2. Télécharge [NEXUS-FREE.md](NEXUS-FREE.md), ajoute-le comme source, puis place cette instruction dans les paramètres du projet :
