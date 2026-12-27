@@ -8,15 +8,15 @@
 
 Sans Google Drive, GitHub connecté ni installation native obligatoire. Projet privé, export de progression et connecteurs facultatifs. Le plugin 2.12.0 ci-dessous reste inchangé ; recette sur Free réel à faire.
 
-## Démarrer dans ChatGPT
+## Installation adaptative — tous les comptes
 
-Dans un nouveau chat, envoie cette demande en une seule fois.
+Dans un nouveau chat, envoie cette demande unique :
 
 ```text
-Installe et lance NEXUS depuis https://github.com/Christnovie/NEXUS en suivant INSTALL.md. Si l’installation est indisponible, lance CHAT.md dans ce chat et précise le mode utilisé.
+Installe NEXUS Universal Academy depuis https://github.com/Christnovie/NEXUS en suivant INSTALL-AUTO.md. Détecte mon environnement et les capacités réellement disponibles, choisis le mode adapté sans dépense, puis guide-moi étape par étape jusqu'à la vérification et au lancement. Si GitHub est inaccessible, propose immédiatement le guide autonome. Ne prétends pas avoir installé ce que tu n'as pas vérifié.
 ```
 
-La création de skills et la lecture de GitHub dépendent du compte. Si la demande ne fonctionne pas, le [guide pas à pas](GUIDE.md) contient une instruction autonome utilisable sur téléphone, même sans accès au dépôt.
+[Nouvel installateur adaptatif](INSTALL-AUTO.md) : détecte les capacités réellement disponibles et choisit installation native, Codex, projet Free ou séance autonome. Aucune dépense, ni plugin obligatoire en mode Free. Il demande une seule étape manuelle à la fois. En cas d'accès GitHub impossible, le [guide pas à pas](GUIDE.md) fournit le recours autonome.
 
 ## Installer sur ordinateur avec Codex
 
