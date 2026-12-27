@@ -1,8 +1,8 @@
 # Installer NEXUS depuis GitHub
 
-Traiter la demande explicite d'installation comme une demande de création ou de mise à jour du skill personnel nexus-universal-academy. Agir sur le compte demandeur uniquement. Ne pas demander de téléchargement, de copier-coller supplémentaire ni de jeton.
+**Point d'entrée pour tout compte : [INSTALL-AUTO.md](INSTALL-AUTO.md).** La suite décrit la voie d'installation native uniquement, après détection et sélection. Si la création de skills est indisponible, utiliser le mode Free du nouveau protocole, qui privilégie le projet privé quand disponible. Aucune installation native présumée.
 
-Pour une demande de séance sans installation ou un compte qui ne permet pas la création de skills, ouvrir [CHAT.md](CHAT.md) directement et annoncer « Mode conversationnel · séance uniquement ». Ne pas exiger de compte GitHub si le texte est accessible publiquement. Si le dépôt est illisible, le signaler et indiquer que le guide contient une instruction autonome. Ne pas annoncer d'accès au contenu non lu.
+Une fois la voie native sélectionnée, traiter la demande comme une création ou mise à jour du skill personnel nexus-universal-academy. Agir sur le compte demandeur uniquement. Ne demander ni jeton ni téléchargement/copie superflue. Si l'installation native ou ses vérifications sont impossibles, revenir à INSTALL-AUTO.md et proposer le mode Free adapté, avec le projet privé si disponible ou la conversation seule. Ne jamais annoncer un accès à du contenu non lu.
 
 Pour une installation depuis le terminal Codex, utiliser le [guide](GUIDE.md#3-codex-sur-ordinateur) et le [catalogue](.agents/plugins/marketplace.json). Vérifier que le plugin est actif et conforme à la version attendue. Ne pas installer simultanément deux copies du même skill. Une installation locale ne donne aucun accès à un autre compte.
 
