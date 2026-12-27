@@ -2,6 +2,12 @@
 
 **2.12.0** · Un tuteur adaptatif pour apprendre par des exercices, des expériences et des projets. Le moteur comporte 36 modules de départ et 144 idées de projets informatiques. Il peut préparer des fiches pour d'autres disciplines.
 
+## ChatGPT Free — édition 2.13.0 (bêta publique)
+
+[Installer NEXUS Free](free/README.md) · [Guide autonome à copier/télécharger](free/NEXUS-FREE.md)
+
+Sans Google Drive, GitHub connecté ni installation native obligatoire. Projet privé, export de progression et connecteurs facultatifs. Le plugin 2.12.0 ci-dessous reste inchangé ; recette sur Free réel à faire.
+
 ## Démarrer dans ChatGPT
 
 Dans un nouveau chat, envoie cette demande en une seule fois.
