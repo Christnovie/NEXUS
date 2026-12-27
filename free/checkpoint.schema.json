@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NEXUS Free checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "engine_version",
+    "learner_id",
+    "curriculum_id",
+    "theme",
+    "goal",
+    "constraints",
+    "revision",
+    "parent_revision",
+    "checkpoint_id",
+    "parent_checkpoint_id",
+    "session_status",
+    "competencies",
+    "pending",
+    "skill_drafts",
+    "next_action",
+    "source_notes"
+  ],
+  "properties": {
+    "schema": {
+      "const": "nexus-free-checkpoint/1"
+    },
+    "engine_version": {
+      "const": "2.13.0"
+    },
+    "learner_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "curriculum_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "theme": {
+      "type": "string",
+      "minLength": 1
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "parent_revision": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "checkpoint_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "parent_checkpoint_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "session_status": {
+      "enum": [
+        "in_progress",
+        "closed"
+      ]
+    },
+    "competencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "level",
+          "evidence_status",
+          "evidence",
+          "assistance",
+          "transfer_verified",
+          "retention_verified"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "level": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 5
+          },
+          "evidence_status": {
+            "enum": [
+              "observed",
+              "reported",
+              "unverified"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "assistance": {
+            "enum": [
+              null,
+              "A0",
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ]
+          },
+          "transfer_verified": {
+            "type": "boolean"
+          },
+          "retention_verified": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "pending": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "skill_drafts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "version",
+          "status",
+          "summary"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "version": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+          },
+          "status": {
+            "const": "provisional"
+          },
+          "summary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "next_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "revision": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parent_revision": {
+            "type": "null"
+          },
+          "parent_checkpoint_id": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "parent_revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "parent_checkpoint_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        }
+      }
+    }
+  ]
+}
