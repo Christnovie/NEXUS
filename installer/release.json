@@ -1,0 +1,26 @@
+{
+  "name": "NEXUS Adaptive Installer",
+  "version": "1.0.0",
+  "status": "beta",
+  "base_public_commit": "9b7ac098a5cf7edb73570064cba87e11806933bf",
+  "compatible_native_version": "2.12.0",
+  "compatible_free_engine_version": "2.13.0",
+  "tests": {
+    "synthetic_reference_passed": 32,
+    "free_package_static_and_synthetic_passed": 21,
+    "actual_host_tested": false
+  },
+  "sha256": {
+    "INSTALL-AUTO.md": "e3e2454b0304ab25fcfa67f6abac619937b1b327b0589245ce6021fc730382a6",
+    "README.md": "e5d979cbb45320ce4bdf5f9301136ef8e2bae58c329b84421e67045bcf6fc544",
+    "INSTALL.md": "89a0ab2c5ccc43c18724cfd20f5910298e904226e36c8eec98479205ebb01436",
+    "GUIDE.md": "a35f6328d473db112f23ea05158fcd72a06c99d177d8f7b1f7b2ec71971d78e4",
+    "free/README.md": "494acf3473bbca9116534510842ee65162c3f6759f57666dd98bcc1c47ec5242",
+    "free/NEXUS-FREE.md": "f3b5d3f730efc9f908a0ee24243d11ff469b5c0771dbbc166d6ff01be558da93",
+    "free/tests/RECETTE.md": "e279e34829981b0c1200265fcffedeae052c2d2058fdc39f8880efbda8100626",
+    "free/release.json": "26ef7e90e750085e83ba524b386a729d5032a37122defd308a2f63b8e92caa79",
+    "installer/decision.py": "296143f47ea4a1296758c9241218020f22e0c16d0f2d915ea2babfe4b96b8003",
+    "installer/test_decision.py": "3f58a688d7fb44c59ef5e8ffdbd4815c0b8369a4f001c411519f3775c2d08ada",
+    "installer/RECETTE.md": "9860337eb2c7215b5b4e5b3c4b3eb111f9ae44e593dca0cc0a61e81368790daf"
+  }
+}
